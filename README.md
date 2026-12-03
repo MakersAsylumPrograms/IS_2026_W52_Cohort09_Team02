@@ -1,5 +1,5 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 02
+## 2026 Week 52 Cohort 09 Team 02
 ## Infinity Gauntlet
 
 ### Problem Statement
@@ -10,7 +10,6 @@ There should be alternative controllers to keyboard/mouse, because they are not 
 
 We are building a smart glove that will detect gestures and share them with our PC/mobile. The gestures are common, but their actions are customizable.
 
-Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
 ## License
