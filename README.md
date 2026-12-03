@@ -33,7 +33,7 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 * [Maker's Asylum](https://github.com/MakersAsylumIndia)
 * [Anool](https://github.com/Anool)
-* Advik Shanker Agarwal
+* [Advik Shanker Agarwal](https://github.com/taken911)
 * Sohum Anand
 * Udeesh Bhoot
 * Veer Shah
