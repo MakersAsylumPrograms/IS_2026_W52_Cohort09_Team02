@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1731" height="630" viewBox="30.0 10.0 1731.0 630.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="30.0" y="10.0" width="1731.0" height="630.0" fill="#ffffff"/>
+<rect x="90.0" y="30.0" width="1070.0" height="220.0" rx="33.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="100.0" y="110.0" width="100.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="280.0" y="110.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="470.0" y="110.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="680.0" y="110.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="50.0" y="320.0" width="590.0" height="220.0" rx="33.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="100.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="280.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="470.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="740.0" y="330.0" width="640.0" height="220.0" rx="33.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="760.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="910.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1070.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1230.0" y="354.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="930.0" y="110.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1610.0" y="90.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1610.0" y="200.0" width="130.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1616.0" y="310.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1621.0" y="430.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1610.0" y="560.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<path d="M200.0,140.0 L280.0,140.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M400.0,140.0 L470.0,140.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M590.0,140.0 L680.0,140.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M800.0,140.0 L930.0,140.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1670.0,150.0 L1670.0,230.0 L1610.0,230.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1675.0,260.0 L1675.0,340.0 L1616.0,340.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1677.7,370.0 L1677.7,430.0 L1681.0,430.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1680.6,490.0 L1680.6,558.6 L1679.8,558.6" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="625.0" y="143.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">First time setup</text>
+<text x="150.0" y="136.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Wear the</text>
+<text x="150.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">glove!</text>
+<text x="340.0" y="136.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Switch on the</text>
+<text x="340.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">power switch!</text>
+<text x="530.0" y="136.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Connect device</text>
+<text x="530.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">tomobile/PC/projector</text>
+<text x="740.0" y="136.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Use the device</text>
+<text x="740.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">as a mouse</text>
+<text x="345.0" y="433.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Read Emails using the Glove</text>
+<text x="160.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Previos/Next</text>
+<text x="160.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">email actions</text>
+<text x="340.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Selecting emails</text>
+<text x="340.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">with an action</text>
+<text x="530.0" y="373.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Archive/star/delete/move</text>
+<text x="530.0" y="387.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">to spam/ change</text>
+<text x="530.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">category</text>
+<text x="1060.0" y="443.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Read WhatsApp using the Glove</text>
+<text x="820.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Previos/Next</text>
+<text x="820.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">group/chat</text>
+<text x="970.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Swipe right to</text>
+<text x="970.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">mute/archive</text>
+<text x="1130.0" y="373.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Archive/pin</text>
+<text x="1130.0" y="387.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">chat/mark as</text>
+<text x="1130.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">read</text>
+<text x="1290.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Scroll inside a</text>
+<text x="1290.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">chat</text>
+<text x="990.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Gesture to</text>
+<text x="990.0" y="136.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">switch apps</text>
+<text x="990.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">similar to</text>
+<text x="990.0" y="165.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Alt+Tab</text>
+<text x="1670.0" y="109.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Button pressed</text>
+<text x="1670.0" y="123.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">for</text>
+<text x="1670.0" y="138.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">configuration</text>
+<text x="1675.0" y="226.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Start a hotspot</text>
+<text x="1675.0" y="240.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">with ESP32 WiFi</text>
+<text x="1676.0" y="336.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Connect using</text>
+<text x="1676.0" y="350.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">phone/PC</text>
+<text x="1681.0" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Automatically</text>
+<text x="1681.0" y="456.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">opens a webpage</text>
+<text x="1681.0" y="470.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">for</text>
+<text x="1681.0" y="485.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">configurations</text>
+<text x="1670.0" y="579.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Pressing save</text>
+<text x="1670.0" y="593.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">stops the</text>
+<text x="1670.0" y="608.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">hotspot</text>
+</svg>

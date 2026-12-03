@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="680" viewBox="130.0 0.0 1410.0 680.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="130.0" y="0.0" width="1410.0" height="680.0" fill="#ffffff"/>
+<rect x="420.0" y="210.0" width="170.0" height="100.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="440.0" y="500.0" width="160.0" height="160.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="200.0" y="240.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="720.0" y="170.0" width="230.0" height="150.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="320.0" y="35.0" width="130.0" height="70.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="540.0" y="20.0" width="130.0" height="70.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="150.0" y="380.0" width="170.0" height="100.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="720.0" y="500.0" width="170.0" height="100.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1060.0" y="300.0" width="230.0" height="320.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1290.0" y="300.0" width="230.0" height="320.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<path d="M508.1,310.0 L508.1,500.0 L520.0,500.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)" marker-start="url(#arrs)"/>
+<path d="M540.8,310.0 L540.8,560.0 L720.0,560.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M586.5,90.0 L586.5,208.5 L523.7,208.5" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="505.0" y="249.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">controller</text>
+<text x="505.0" y="263.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="505.0" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/</text>
+<text x="520.0" y="569.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">motion sensor</text>
+<text x="520.0" y="583.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="520.0" y="598.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">https://evelta.com/7semi-bno055-9-dof-absolute-orientation-sensor-breakout-i2c-qwiic/</text>
+<text x="260.0" y="273.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Battery</text>
+<text x="835.0" y="234.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Flex sensor</text>
+<text x="835.0" y="248.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="835.0" y="263.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">https://robocraze.com/products/flex-sensor-2-2</text>
+<text x="385.0" y="66.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">on/off</text>
+<text x="385.0" y="80.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">http://robu.in/product/1-month-warranty-255/</text>
+<text x="605.0" y="51.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">fuction key</text>
+<text x="605.0" y="65.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">https://evelta.com/grove-dual-push-button-module-seeed-studio/</text>
+<text x="235.0" y="419.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Motion sensor</text>
+<text x="235.0" y="433.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="235.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">https://robu.in/product/wit-hwt905-485-high-precision-motion-sensor-9dof-ahrs-imu-module/</text>
+<text x="805.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">display</text>
+<text x="805.0" y="546.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="805.0" y="560.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">OLED</text>
+<text x="805.0" y="575.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">https://evelta.com/grove-oled-yellow-blue-display-0-96-ssd1315-spi-iic-3-3v-5v/</text>
+<text x="1175.0" y="449.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">1. Twirl Kind off yes2. Bend</text>
+<text x="1175.0" y="463.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">fingers (F)</text>
+<text x="1175.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">3. Weight is 1gm assumed</text>
+<text x="1405.0" y="449.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">1. Twirl fingers (M)2. Bend</text>
+<text x="1405.0" y="463.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">fingers</text>
+<text x="1405.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">3. Weight is 2gm on Robu</text>
+<text x="1190.0" y="288.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">FLEX</text>
+<text x="1340.0" y="288.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">MOTION</text>
+<rect x="495.2" y="462.3" width="25.8" height="16" fill="#ffffff"/>
+<text x="508.1" y="473.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">I2C</text>
+<rect x="531.6" y="552.0" width="25.8" height="16" fill="#ffffff"/>
+<text x="544.5" y="563.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">I2C</text>
+<rect x="570.3" y="126.9" width="32.4" height="16" fill="#ffffff"/>
+<text x="586.5" y="138.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">GPIO</text>
+</svg>

@@ -1,8 +1,15 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## YY COHORT
-## NAME OF PROJECT
+## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 02
+## Infinity Gauntlet
 
-Describe the project.
+### Problem Statement
+
+There should be alternative controllers to keyboard/mouse, because they are not always easy to carry around.
+
+### Project Description (How It Works)
+
+We are building a smart glove that will detect gestures and share them with our PC/mobile. The gestures are common, but their actions are customizable.
+
 Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
@@ -25,8 +32,9 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 ## 📬 Contact/Team
 
-> _List team members and contact emails or GitHub profiles._
-[@anool](https://github.com/Anool)
-> 
->
-> ---
+* [Maker's Asylum](https://github.com/MakersAsylumIndia)
+* [Anool](https://github.com/Anool)
+* Advik Shanker Agarwal
+* Sohum Anand
+* Udeesh Bhoot
+* Veer Shah
