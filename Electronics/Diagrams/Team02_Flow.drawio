@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="flow" name="Flow Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;First time setup&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="1070" x="90" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Wear the glove!" vertex="1">
+          <mxGeometry height="60" width="100" x="100" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Switch on the power switch!" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-5" edge="1" parent="1" source="qdFTrwMmGUa3UPS9uzjZ-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="qdFTrwMmGUa3UPS9uzjZ-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="215" y="140" as="sourcePoint" />
+            <mxPoint x="265" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Connect device to&lt;div&gt;mobile/PC/projector&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-8" edge="1" parent="1" source="qdFTrwMmGUa3UPS9uzjZ-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="qdFTrwMmGUa3UPS9uzjZ-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="140" as="sourcePoint" />
+            <mxPoint x="460" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Use the device as a mouse" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-10" edge="1" parent="1" source="qdFTrwMmGUa3UPS9uzjZ-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qdFTrwMmGUa3UPS9uzjZ-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="165" as="sourcePoint" />
+            <mxPoint x="640" y="115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Read Emails using the Glove&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="590" x="50" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Previos/Next email actions" vertex="1">
+          <mxGeometry height="60" width="120" x="100" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Selecting emails with an action" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Archive/star/delete/&lt;div&gt;move to spam/ change category&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Read WhatsApp using the Glove&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="640" x="740" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Previos/Next group/chat" vertex="1">
+          <mxGeometry height="60" width="120" x="760" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Swipe right to mute/archive" vertex="1">
+          <mxGeometry height="60" width="120" x="910" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Archive/pin chat/mark as read" vertex="1">
+          <mxGeometry height="60" width="120" x="1070" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Scroll inside a chat" vertex="1">
+          <mxGeometry height="60" width="120" x="1230" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Gesture to switch apps similar to Alt+Tab" vertex="1">
+          <mxGeometry height="60" width="120" x="930" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qdFTrwMmGUa3UPS9uzjZ-21" edge="1" parent="1" source="qdFTrwMmGUa3UPS9uzjZ-9" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qdFTrwMmGUa3UPS9uzjZ-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="820" y="130" as="sourcePoint" />
+            <mxPoint x="910" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-7" edge="1" parent="1" source="JLdJT59mkEDO6q1px1m1-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JLdJT59mkEDO6q1px1m1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Button pressed for configuration" vertex="1">
+          <mxGeometry height="60" width="120" x="1610" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-6" edge="1" parent="1" source="JLdJT59mkEDO6q1px1m1-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JLdJT59mkEDO6q1px1m1-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Start a hotspot with ESP32 WiFi" vertex="1">
+          <mxGeometry height="60" width="130" x="1610" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-8" edge="1" parent="1" source="JLdJT59mkEDO6q1px1m1-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JLdJT59mkEDO6q1px1m1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Connect using phone/PC" vertex="1">
+          <mxGeometry height="60" width="120" x="1616" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Automatically opens a webpage for configurations" vertex="1">
+          <mxGeometry height="60" width="120" x="1621" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Pressing save stops the hotspot" vertex="1">
+          <mxGeometry height="60" width="120" x="1610" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="JLdJT59mkEDO6q1px1m1-9" edge="1" parent="1" source="JLdJT59mkEDO6q1px1m1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.582;entryY=-0.024;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JLdJT59mkEDO6q1px1m1-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

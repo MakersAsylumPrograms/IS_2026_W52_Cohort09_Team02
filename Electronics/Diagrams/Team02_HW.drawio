@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="hwblock" name="HW Block Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-1" edge="1" parent="1" source="pZoR7q2yre9gA7EsCKHH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="hCQPcjsiY0jcYVLS4Pn5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-2" connectable="0" parent="ZDseGss3v9YIk7HiEfY8-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="I2C" vertex="1">
+          <mxGeometry relative="1" x="-0.1562" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pZoR7q2yre9gA7EsCKHH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="controller&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="420" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="hCQPcjsiY0jcYVLS4Pn5-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="motion sensor&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;https://evelta.com/7semi-bno055-9-dof-absolute-orientation-sensor-breakout-i2c-qwiic/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="160" x="440" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="hCQPcjsiY0jcYVLS4Pn5-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Battery&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="pZoR7q2yre9gA7EsCKHH-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Flex sensor&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;https://robocraze.com/products/flex-sensor-2-2&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="230" x="720" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="pZoR7q2yre9gA7EsCKHH-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;on/off&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;http://robu.in/product/1-month-warranty-255/&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="320" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="pZoR7q2yre9gA7EsCKHH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;a href=&quot;https://evelta.com/grove-dual-push-button-module-seeed-studio/&quot;&gt;fuction key&amp;nbsp;&lt;/a&gt;&lt;/div&gt;&lt;div&gt;https://evelta.com/grove-dual-push-button-module-seeed-studio/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="540" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1NavY-nCdm1DfN4IRfRV-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Motion sensor&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;https://robu.in/product/wit-hwt905-485-high-precision-motion-sensor-9dof-ahrs-imu-module/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="150" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="1NavY-nCdm1DfN4IRfRV-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="display&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;OLED&lt;/div&gt;&lt;div&gt;https://evelta.com/grove-oled-yellow-blue-display-0-96-ssd1315-spi-iic-3-3v-5v/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="720" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-3" edge="1" parent="1" source="pZoR7q2yre9gA7EsCKHH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.6;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1NavY-nCdm1DfN4IRfRV-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-4" connectable="0" parent="ZDseGss3v9YIk7HiEfY8-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="I2C" vertex="1">
+          <mxGeometry relative="1" x="0.0206" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-6" edge="1" parent="1" source="pZoR7q2yre9gA7EsCKHH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.61;entryY=-0.015;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pZoR7q2yre9gA7EsCKHH-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-7" connectable="0" parent="ZDseGss3v9YIk7HiEfY8-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO" vertex="1">
+          <mxGeometry relative="1" x="-0.621" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1. Twirl Kind off yes&lt;div&gt;2. Bend fingers (F)&lt;/div&gt;&lt;div&gt;3. Weight is 1gm assumed&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="230" x="1060" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1. Twirl fingers&amp;nbsp; (M)&lt;div&gt;2. Bend fingers&lt;br&gt;3. Weight is 2gm on Robu&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="230" x="1290" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLEX" vertex="1">
+          <mxGeometry height="30" width="60" x="1160" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ZDseGss3v9YIk7HiEfY8-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="MOTION" vertex="1">
+          <mxGeometry height="30" width="60" x="1310" y="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
